@@ -41,8 +41,24 @@ section{padding:82px 0}
 
 .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
 .about-card,.info-card,.reserve-card,.dish{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:26px}
-.about-art{min-height:300px;border-radius:13px;background:linear-gradient(145deg,#0c3150,#07111d 65%);display:grid;place-items:center;border:1px solid #17466a}
-.monogram{font-size:68px;font-weight:900;letter-spacing:8px;color:#dceeff;text-shadow:0 0 35px #168bd8}
+
+/* IMAGEM DA IDENTIDADE */
+.about-art{
+ min-height:300px;
+ border-radius:13px;
+ overflow:hidden;
+ border:1px solid #17466a;
+ background:linear-gradient(145deg,#0c3150,#07111d 65%);
+}
+
+.identity-image{
+ width:100%;
+ height:100%;
+ min-height:300px;
+ object-fit:cover;
+ display:block;
+}
+
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
 .feature{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:10px}
 .feature b{display:block;color:#55baff;margin-bottom:5px}
@@ -141,8 +157,18 @@ form{grid-template-columns:1fr}
     <p>O NOSKCAJ é um conceito de restaurante de luxo inspirado na gastronomia internacional. A proposta reúne influências portuguesas, italianas, japonesas, brasileiras, francesas e americanas, valorizando ingredientes, apresentação e serviço.</p>
     <p>O ambiente combina uma decoração contemporânea, tons escuros e apontamentos azuis, criando uma atmosfera elegante e acolhedora.</p>
    </div>
-   <div class="about-art"><div class="monogram">N.</div></div>
+
+   <!-- IMAGEM NO LUGAR DO N. -->
+   <div class="about-art">
+    <img
+     src="https://eu-prod.asyncgw.teams.microsoft.com/v1/4a6ca2fa-daf0-4754-8d3c-501063975d1b/objects/0-csea-d15-0eeee490e56b3ee7a65599ee68b44daf/views/imgpsh_fullsize"
+     alt="NOSKCAJ - Identidade do restaurante"
+     class="identity-image"
+     loading="lazy"
+    >
+   </div>
   </div>
+
   <div class="features">
    <div class="feature"><b>Gastronomia internacional</b><span>Pratos inspirados em diferentes culturas.</span></div>
    <div class="feature"><b>Ambiente elegante</b><span>Design moderno em preto e azul.</span></div>
@@ -219,22 +245,21 @@ form{grid-template-columns:1fr}
     <div class="dish-body"><h3>Tarte de limão</h3><p>Tarte de limão com merengue ligeiramente tostado.</p><div class="price">9,00 €</div></div>
    </article>
 
-  <article class="dish" data-category="bebidas">
-  <div class="dish-top">
-    <img
+   <article class="dish" data-category="bebidas">
+    <div class="dish-top">
+     <img
       src="https://cocktailcorner.fr/medias/425e327e933e757f3f3b.webp"
       alt="Limonada caseira"
       loading="lazy"
       onerror="this.parentElement.innerHTML='Imagem indisponível';"
-    >
-  </div>
-
-  <div class="dish-body">
-    <h3>Limonada caseira</h3>
-    <p>Limonada fresca preparada no momento.</p>
-    <div class="price">5,00 €</div>
-  </div>
-</article>
+     >
+    </div>
+    <div class="dish-body">
+     <h3>Limonada caseira</h3>
+     <p>Limonada fresca preparada no momento.</p>
+     <div class="price">5,00 €</div>
+    </div>
+   </article>
 
    <article class="dish" data-category="bebidas">
     <div class="dish-top"><img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=85" alt="Água mineral" loading="lazy"></div>
